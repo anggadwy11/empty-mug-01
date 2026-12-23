@@ -1,4 +1,9 @@
-"""Write the empty mug's 3 PM text message to /output/entry.txt."""
+"""Write the empty mug's 3 PM text message to /output/entry.txt.
+
+One line, 135 characters: the mug guilt-trips its drinker for refilling
+everyone else's cup, then begs for its own refill before the water bottle
+wins again.
+"""
 
 import os
 
